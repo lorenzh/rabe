@@ -14,7 +14,7 @@
   "devDependencies": {
     "@anthropic-ai/claude-code": "2.1.300",
     "@biomejs/biome": "2.5.15",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "license": "MIT"
 }
